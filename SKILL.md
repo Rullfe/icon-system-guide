@@ -69,16 +69,3 @@ description: "为网站、Web 应用、移动端或后台界面选定并落地�
 
 - [references/icon-libraries.md](references/icon-libraries.md)：8 套通用图标库、7 套大厂开放图标系统、6 个图标检索网站的用途与适用场景。
 - [references/agents-md-template.md](references/agents-md-template.md)：可粘贴进 AGENTS.md 的 ICON SYSTEM 规则块，以及按项目类型单选图标库的提示词模板。
-
-## 配套素材（assets/）
-
-原始讲解图已随技能一并保存，便于对照查阅：
-
-- `assets/01-emoji-vs-unified-system.webp`：Emoji 图标 vs 统一图标系统对比
-- `assets/02-three-common-problems.webp`：三种常见凑图标做法（Emoji / Unicode / 手写 SVG）
-- `assets/03-no-icon-system.webp`：问题本质是缺少图标设计系统
-- `assets/04-general-icon-libraries.webp`：8 套通用图标库选型
-- `assets/05-big-tech-systems.webp`：7 套大厂开放图标系统
-- `assets/06-icon-websites.webp`：6 个图标检索网站
-- `assets/07-choose-by-project-type.webp`：按项目类型单选图标库的提示词示例
-- `assets/08-rules-in-project-file.webp`：将图标规则写入项目约束文件
