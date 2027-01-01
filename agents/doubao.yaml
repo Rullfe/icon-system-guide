@@ -1,0 +1,7 @@
+interface:
+  display_name: "图标系统规范"
+  short_description: "为 Web/应用界面选定并统一一套图标库，禁用 Emoji、Unicode 与手写 SVG"
+  default_prompt: "使用 $icon-system-guide 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
