@@ -12,7 +12,7 @@
 
 | # | 图标库 | 定位 | 适用场景 |
 | --- | --- | --- | --- |
-| 1 | Lucide | 默认首选 | AI 产品 / SaaS / 工具；开源、风格现代、与 React 生态兼容、通用性强 |
+| 1 | Lucide | 默认首选 | 智能应用 / SaaS / 工具；开源、风格现代、与 React 生态兼容、通用性强 |
 | 2 | Phosphor | 更有表现力 | C 端 / 创意产品 / PPT |
 | 3 | Heroicons | 极简 | Tailwind / 官网 |
 | 4 | Tabler Icons | 后台向 | 数据 / 工具 / 后台系统 |
@@ -50,7 +50,7 @@
 
 ## 选型速记
 
-- 新项目、通用 Web/AI 产品 → Lucide。
+- 新项目、通用 Web / 智能应用 → Lucide。
 - 中后台、数据密集 → Tabler / Carbon / Ant Design Icons。
 - C 端创意向 → Phosphor。
 - 移动端/国内产品 → Remix Icon / Material Symbols。

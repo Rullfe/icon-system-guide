@@ -8,7 +8,7 @@ description: "为网站、Web 应用、移动端或后台界面选定并落地�
 
 ## 核心原则
 
-界面图标必须来自**同一套成熟图标库**，全站/全端只选一套，不混用。问题的本质不是 SVG 格式，而是缺少统一的图标设计系统：成熟库在同一网格、统一线宽、统一圆角、统一视觉大小下绘制；AI 临时产出的图标往往线宽不一、圆角不同、比例混乱、重心不稳。
+界面图标必须来自**同一套成熟图标库**，全站/全端只选一套，不混用。问题的本质不是 SVG 格式，而是缺少统一的图标设计系统：成熟库在同一网格、统一线宽、统一圆角、统一视觉大小下绘制；临时手写或生成的图标往往线宽不一、圆角不同、比例混乱、重心不稳。
 
 ## 三条硬禁令
 
@@ -28,7 +28,7 @@ description: "为网站、Web 应用、移动端或后台界面选定并落地�
 
 | 项目类型 | 首选图标库 |
 | --- | --- |
-| AI 产品 / SaaS / 通用工具 | Lucide |
+| 智能应用 / SaaS / 通用工具 | Lucide |
 | 年轻 C 端 / 创意产品 / PPT | Phosphor |
 | 极简网页 / Tailwind 官网 | Heroicons |
 | 后台 / 数据 / 工具系统 | Tabler Icons |
@@ -55,7 +55,7 @@ description: "为网站、Web 应用、移动端或后台界面选定并落地�
 
 ### 3. 把规则写进项目默认约束文件
 
-不要每次对话重新提醒。将图标规则写入项目的 `AGENTS.md`（或 PROJECT RULES / 项目规范文件），约束后续所有 AI 生成与修改。可直接复用 [references/agents-md-template.md](references/agents-md-template.md) 中的规则块与选型提示词模板。
+不要每次对话重新提醒。将图标规则写入项目的 `AGENTS.md`（或 PROJECT RULES / 项目规范文件），约束后续所有界面代码的生成与修改。可直接复用 [references/agents-md-template.md](references/agents-md-template.md) 中的规则块与选型提示词模板。
 
 ## 评审与替换现有图标
 
@@ -68,4 +68,4 @@ description: "为网站、Web 应用、移动端或后台界面选定并落地�
 ## 参考资源
 
 - [references/icon-libraries.md](references/icon-libraries.md)：8 套通用图标库、7 套大厂开放图标系统、6 个图标检索网站的用途与适用场景。
-- [references/agents-md-template.md](references/agents-md-template.md)：可粘贴进 AGENTS.md 的 ICON SYSTEM 规则块，以及让 AI 按项目类型单选图标库的提示词模板。
+- [references/agents-md-template.md](references/agents-md-template.md)：可粘贴进 AGENTS.md 的 ICON SYSTEM 规则块，以及按项目类型单选图标库的提示词模板。
